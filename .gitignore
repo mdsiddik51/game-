@@ -1,0 +1,23 @@
+# Dependencies & Build artifacts
+node_modules/
+.next/
+out/
+dist/
+build/
+target/
+
+# Environment & Secrets
+.env
+.env.local
+.env*.local
+
+# Logs & Test artifacts
+*.log
+playwright-report/
+test-results/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
